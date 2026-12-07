@@ -1,0 +1,6 @@
+@RSproduct_HostAddress = http://localhost:5215
+
+GET {{RSproduct_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
